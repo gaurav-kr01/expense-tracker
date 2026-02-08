@@ -1,7 +1,2 @@
-500,food,dinner
-300,food,lunch
-100,haircutting,hair
-400,taxi,travel
-700,fest,fees
-150,toy,sister
-,,
+300,lunch,food
+500,cab,travel
