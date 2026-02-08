@@ -1,2 +1,0 @@
-300,lunch,food
-500,cab,travel
